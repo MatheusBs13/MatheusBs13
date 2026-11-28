@@ -1,140 +1,150 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=180&section=header&text=DATA%20%7C%20CODE%20%7C%20INTELLIGENCE&fontSize=30&fontColor=58A6FF&fontAlign=50&fontAlignY=50"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=252B20&height=180&section=header&text=DADOS%20%7C%20TECNOLOGIA%20%7C%20INTELIG%C3%8ANCIA&fontSize=25&fontColor=C5CE9B&fontAlign=50&fontAlignY=50"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Data+Scientist;Machine+Learning+%26+Predictive+Analytics;Python+%7C+SQL+%7C+Data+%26+AI;Turning+data+into+intelligence" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=3000&pause=1000&color=A3B18A&center=true&vCenter=true&width=750&lines=Cientista+de+Dados;Machine+Learning+%26+Modelagem+Preditiva;Python+%7C+SQL+%7C+Engenharia+de+Dados;Transformando+dados+em+intelig%C3%AAncia" />
 
 <br/>
 
-<a href="https://github.com/MatheusBs13">
-<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github"/>
-</a>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Machine_Learning-Data_Science-8A2BE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Ci%C3%AAncia_de_Dados-606C38?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Python-283618?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Machine_Learning-7F8F50?style=for-the-badge"/>
 
 </div>
 
 ---
 
-## 👨🏾‍💻 About Me
+## 👨🏾‍💻 Sobre mim
 
-I'm a Data Scientist with a background in Information Systems and specialization in Data Science.
+Olá! Sou Matheus, profissional de tecnologia com formação em Sistemas de Informação e especialização em Ciência de Dados.
 
-I work with data to understand business problems, identify patterns, develop predictive models and transform information into actionable insights.
+Atuo na área de dados, conectando análise, programação e inteligência de negócio para transformar informações em soluções que apoiam a tomada de decisão.
 
-My interests combine Data Science, Machine Learning, Data Engineering and Software Development, with a focus on building practical solutions and continuously improving my technical skills.
+Tenho interesse especial em modelagem preditiva, análise de comportamento de clientes, Machine Learning e automação de processos.
 
-- 📊 Exploratory Data Analysis & Statistical Analysis
-- 🤖 Machine Learning & Predictive Modeling
-- 👥 Customer Behavior & Segmentation
-- 🔎 Classification & Clustering
-- ⚙️ ETL, Data Pipelines & Automation
-- 🐍 Python & SQL for data-driven solutions
-- ☁️ Cloud, AI and scalable data applications
+Minha experiência envolve trabalhar com dados para identificar padrões, desenvolver modelos analíticos e encontrar oportunidades de melhoria em problemas reais de negócio.
+
+### 🔎 Principais áreas de atuação
+
+- Ciência de Dados e análise exploratória (EDA)
+- Machine Learning e modelagem preditiva
+- Modelos supervisionados e não supervisionados
+- Classificação, regressão e clusterização
+- Análise de comportamento e segmentação de clientes
+- Feature Engineering e seleção de variáveis
+- Análise de propensão e previsão de churn
+- Engenharia de Dados e processos ETL/ELT
+- Automação e integração de dados
+- Desenvolvimento de soluções utilizando Python e SQL
 
 ---
 
-## 🧰 Tech Stack
+## 🛠️ Tecnologias e ferramentas
 
-### Data Science & Machine Learning
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,r"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
-</p>
-
-### Databases & Data Engineering
+### Linguagens de programação
 
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white"/>
-<img src="https://img.shields.io/badge/ETL-Data_Pipelines-2EA043?style=for-the-badge"/>
+<img src="https://skillicons.dev/icons?i=python,r,js,html,css"/>
 </p>
 
-### Development & Tools
+### Ciência de Dados e Machine Learning
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,fastapi,html,css,js,react,nodejs"/>
+<img src="https://img.shields.io/badge/Pandas-283618?style=for-the-badge&logo=pandas&logoColor=C5CE9B"/>
+<img src="https://img.shields.io/badge/NumPy-606C38?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-7F8F50?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-414833?style=for-the-badge"/>
 </p>
 
-### Cloud & AI
+### Banco de dados e Engenharia de Dados
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis"/>
+<img src="https://img.shields.io/badge/SQL-606C38?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ETL%20%7C%20ELT-283618?style=for-the-badge"/>
+</p>
+
+### Desenvolvimento e ferramentas
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,fastapi,react,nodejs"/>
+</p>
+
+### Cloud e Inteligência Artificial
 
 <p>
 <img src="https://skillicons.dev/icons?i=aws"/>
-<img src="https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Automation-Intelligent_Systems-0D1117?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Intelig%C3%AAncia_Artificial-606C38?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Automa%C3%A7%C3%A3o-414833?style=for-the-badge"/>
 </p>
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Projetos em destaque
+
+### 📊 Segmentação de Clientes — RFM
+
+Análise de comportamento de clientes utilizando as métricas Recência, Frequência e Valor Monetário (RFM), com o objetivo de identificar perfis de consumo e oportunidades estratégicas de negócio.
+
+**Tecnologias:** Python · Pandas · Análise de Dados
+
+[Ver projeto no GitHub](https://github.com/MatheusBs13/segmentacao-clientes-rfm)
+
+### 🔮 Previsão de Churn
+
+Desenvolvimento de modelos preditivos para identificar clientes com maior propensão ao cancelamento, utilizando análise exploratória, engenharia de atributos e algoritmos de classificação.
+
+**Tecnologias:** Python · Pandas · Scikit-learn · Machine Learning
+
+### ⚙️ Automação de processos e ETL
+
+Desenvolvimento de rotinas para extração, transformação, validação e integração de dados, buscando melhorar a qualidade, consistência e atualização das informações.
+
+**Tecnologias:** Python · SQL · APIs · ETL
+
+### 🤖 Inteligência Artificial e automação
+
+Exploração de aplicações de IA generativa, agentes inteligentes e integração de modelos de linguagem em soluções desenvolvidas com Python.
+
+**Tecnologias:** Python · APIs · IA Generativa · Streamlit
+
+---
+
+## 📈 Estatísticas do GitHub
 
 <div align="center">
 
-<a href="https://github.com/MatheusBs13/segmentacao-clientes-rfm">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=MatheusBs13&repo=segmentacao-clientes-rfm&theme=github_dark&hide_border=true"/>
-</a>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=MatheusBs13&show_icons=true&theme=transparent&hide_border=true&title_color=A3B18A&icon_color=7F8F50&text_color=C5CE9B&bg_color=252B20&include_all_commits=true"/>
 
-</div>
-
-### 📈 Customer Segmentation — RFM Analysis
-
-Customer segmentation using Recency, Frequency and Monetary analysis to identify purchasing behavior, customer profiles and business opportunities.
-
-**Concepts:** Data Analysis · Customer Segmentation · Business Intelligence
-
----
-
-### 🔮 Customer Churn Prediction
-
-Predicting customer churn through behavioral analysis, exploratory data analysis, feature engineering and machine learning classification models.
-
-**Concepts:** Classification · Feature Engineering · Predictive Analytics · Model Evaluation
-
----
-
-### ⚙️ Data Engineering & ETL
-
-Data extraction, transformation, validation and integration processes using Python, SQL and automated workflows.
-
-**Concepts:** ETL · Data Quality · Data Integration · Automation
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=MatheusBs13&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MatheusBs13&layout=compact&theme=github_dark&hide_border=true&langs_count=8"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MatheusBs13&layout=compact&theme=transparent&hide_border=true&title_color=A3B18A&text_color=C5CE9B&bg_color=252B20&langs_count=8"/>
 
 <br/>
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=MatheusBs13&theme=github-dark-blue&hide_border=true"/>
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=MatheusBs13&theme=dark&hide_border=true&background=252B20&ring=A3B18A&fire=7F8F50&currStreakLabel=C5CE9B&sideLabels=A3B18A&dates=9AA18A"/>
 
 </div>
 
 ---
 
-## 📚 Currently Exploring
+## 📚 Aprendizado contínuo
 
-- Advanced Machine Learning
-- Predictive Analytics
-- Data Engineering & Distributed Processing
-- AWS & Cloud Data Solutions
-- Generative AI & AI Agents
-- API development with Python
-- Data pipelines & automation
+Atualmente, direciono meus estudos e desenvolvimento profissional para:
+
+- Machine Learning e modelos preditivos avançados
+- Engenharia de Dados e processamento distribuído
+- AWS e soluções de dados em nuvem
+- Inteligência Artificial Generativa e agentes de IA
+- Desenvolvimento de APIs com Python
+- Automação de processos e pipelines de dados
+- Implantação e monitoramento de modelos
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=100&section=footer&text=Turning%20Data%20Into%20Intelligence&fontColor=58A6FF&fontSize=22"/>
+### 🌿 Transformando dados em decisões.
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=252B20&height=100&section=footer&text=CONHECIMENTO%20%7C%20INOVA%C3%87%C3%83O%20%7C%20EVOLU%C3%87%C3%83O&fontColor=C5CE9B&fontSize=20"/>
 
 </div>
